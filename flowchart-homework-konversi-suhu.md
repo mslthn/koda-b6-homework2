@@ -55,7 +55,7 @@ flowchart TD
     console@{shape: lean-r, label: "output: result"}
     stop@{shape: dbl-circ}
 
-start-->init-->opJudul-->opInput-->cr
+start-->init-->input-->opJudul-->opInput-->cr
 cr-->|true| CtoR-->console-->stop
 cr-->|false| cf
 
